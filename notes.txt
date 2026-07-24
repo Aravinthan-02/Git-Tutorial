@@ -1,1 +1,2 @@
 Here is my git notes
+To initiate a git, use git init
